@@ -170,3 +170,9 @@
 .lightbox-next:hover{transform:translateY(-50%) scale(1.06)}
 @keyframes galleryImageIn{from{opacity:.5;transform:scale(.985)}to{opacity:1;transform:scale(1)}}
 @media(max-width:760px){.product-main-photo{min-height:260px}.gallery-side-nav{width:36px;height:36px;font-size:23px}.gallery-side-prev{left:8px}.gallery-side-next{right:8px}.gallery-zoom-hint{font-size:7px;padding:6px 8px}}
+
+/* Keep the homepage catalogue immediately visible and easy to find */
+.home-products-top{padding-top:42px;padding-bottom:48px;background:#fbfcf8}
+.home-products-top .product-card.reveal{opacity:1!important;transform:none!important;visibility:visible!important}
+.home-products-top .section-head{margin-bottom:24px}
+.home-products-top .product-grid{display:grid}

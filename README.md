@@ -14,6 +14,13 @@ Responsive static storefront built with HTML, CSS and vanilla JavaScript for Git
 ## Catalogue is demo-only
 The initial catalogue contains explicitly marked DEMO listings with no price and disabled purchasing. Replace these with verified products, real photos, supplier/brand details, pack sizes, accurate descriptions, stock and prices before making products available for sale. Do not use unverified claims, product efficacy promises, customer reviews or copied supplier listings.
 
+## Demo features
+- Product/category/crop discovery, search and sorting
+- Local browser cart and wishlist
+- Product detail pages and responsive mobile navigation
+- Farm profit calculator using visitor-entered figures (not live mandi prices)
+- Animated section reveals and reduced-motion support
+
 ## Before taking orders
 1. Add official customer support phone, WhatsApp, email and social URLs in \`assets/js/config.js\`.
 2. Replace demonstration products in \`assets/js/products.js\`.

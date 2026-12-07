@@ -1,11 +1,30 @@
-/* Central catalogue. Add verified products here; empty by design until real catalogue details are supplied.
-Example:
-{ id:"item-001", slug:"product-name", name:"Product name", category:"Daily Wellness", price:2500, compareAt:3000, image:"/assets/images/product-name.webp", gallery:["/assets/images/product-name.webp"], description:"Verified product description.", specs:["Pack size: ..."], stock:12, featured:true, newest:true, popularity:10, variations:[] }
-*/
-window.PRODUCTS = [];
+/* Catalogue demo records are intentionally marked DEMO and cannot be purchased.
+Replace with verified supplier listings, real prices, pack sizes, product images and stock before launch. */
+window.PRODUCTS = [
+{id:"demo-seed-01",slug:"hybrid-vegetable-seeds-demo",name:"Hybrid Vegetable Seeds — Demo Listing",category:"Hybrid Seeds",categorySlug:"hybrid-seeds",crop:"Vegetables",price:null,image:"https://images.unsplash.com/photo-1592982537447-7440770cbfc9?w=900&auto=format&fit=crop",description:"Demonstration catalogue item. Add verified variety, pack size, supplier, germination information and price before publishing.",demo:true,badge:"SAMPLE"},
+{id:"demo-fertilizer-01",slug:"crop-nutrition-fertilizer-demo",name:"Crop Nutrition Fertilizer — Demo Listing",category:"Fertilizers",categorySlug:"fertilizers",crop:"Multiple crops",price:null,image:"https://images.unsplash.com/photo-1589923188900-85dae523342b?w=900&auto=format&fit=crop",description:"Demonstration catalogue item. Replace with a verified product specification, nutrient analysis, pack size and supplier details.",demo:true,badge:"SAMPLE"},
+{id:"demo-sprayer-01",slug:"agriculture-sprayer-demo",name:"Agriculture Sprayer — Demo Listing",category:"Spraying Machines",categorySlug:"spraying-machines",crop:"Multiple crops",price:null,image:"https://images.unsplash.com/photo-1599685315640-6ec5b6f0c1b2?w=900&auto=format&fit=crop",description:"Demonstration equipment listing. Add verified model, capacity, power source, warranty and price before launch.",demo:true,badge:"SAMPLE"},
+{id:"demo-tunnel-01",slug:"tunnel-farming-net-demo",name:"Tunnel Farming Net — Demo Listing",category:"Tunnel Farming Equipment",categorySlug:"farming-equipment",crop:"Vegetables",price:null,image:"https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=900&auto=format&fit=crop",description:"Demonstration listing. Add exact dimensions, material, grade, coverage and verified price before publishing.",demo:true,badge:"SAMPLE"},
+{id:"demo-organic-01",slug:"organic-compost-demo",name:"Organic Compost — Demo Listing",category:"Organic Products",categorySlug:"organic-products",crop:"Kitchen gardening",price:null,image:"https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=900&auto=format&fit=crop",description:"Demonstration listing. Confirm ingredients, weight, supplier, usage information and price before sale.",demo:true,badge:"SAMPLE"},
+{id:"demo-protection-01",slug:"crop-protection-product-demo",name:"Crop Protection Product — Demo Listing",category:"Crop Protection",categorySlug:"crop-protection",crop:"Multiple crops",price:null,image:"https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900&auto=format&fit=crop",description:"Placeholder only. No pesticide or chemical product is offered for sale here. Add only registered, verified listings with approved label information.",demo:true,badge:"SAMPLE"}
+];
 window.CATEGORIES = [
- {name:"Daily Wellness",slug:"daily-wellness",image:"https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?w=700&auto=format&fit=crop",description:"Thoughtful essentials for everyday routines."},
- {name:"Nutrition",slug:"nutrition",image:"https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=700&auto=format&fit=crop",description:"Explore nutrition-focused products."},
- {name:"Personal Care",slug:"personal-care",image:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&auto=format&fit=crop",description:"Make space for considered self-care."},
- {name:"Mind & Rest",slug:"mind-and-rest",image:"https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=700&auto=format&fit=crop",description:"Build a calmer daily rhythm."}
+{name:"Hybrid Seeds",slug:"hybrid-seeds",group:"Seeds",image:"https://images.unsplash.com/photo-1592982537447-7440770cbfc9?w=900&auto=format&fit=crop",description:"Explore hybrid seed varieties once verified catalogue details are available."},
+{name:"Open Pollinated Seeds",slug:"open-pollinated-seeds",group:"Seeds",image:"https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900&auto=format&fit=crop",description:"Open-pollinated seed listings will be added after supplier verification."},
+{name:"Fertilizers",slug:"fertilizers",group:"Fertilizers",image:"https://images.unsplash.com/photo-1589923188900-85dae523342b?w=900&auto=format&fit=crop",description:"Crop nutrition and fertilizer products with verified specifications."},
+{name:"Micronutrients",slug:"micronutrients",group:"Fertilizers",image:"https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=900&auto=format&fit=crop",description:"Micronutrient products and crop nutrition essentials."},
+{name:"Organic Products",slug:"organic-products",group:"Fertilizers",image:"https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=900&auto=format&fit=crop",description:"Organic soil and plant care products."},
+{name:"Crop Protection",slug:"crop-protection",group:"Crop Protection",image:"https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?w=900&auto=format&fit=crop",description:"Only verified and appropriately registered crop-protection listings will be shown."},
+{name:"Spraying Machines",slug:"spraying-machines",group:"Equipment",image:"https://images.unsplash.com/photo-1592982537447-7440770cbfc9?w=900&auto=format&fit=crop",description:"Farm spraying equipment, tools and accessories."},
+{name:"Tunnel Farming Equipment",slug:"farming-equipment",group:"Equipment",image:"https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=900&auto=format&fit=crop",description:"Tunnel, greenhouse and crop-support equipment."}
+];
+window.CROPS = [
+{name:"Wheat",slug:"wheat",image:"https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=700&auto=format&fit=crop"},
+{name:"Rice",slug:"rice",image:"https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?w=700&auto=format&fit=crop"},
+{name:"Maize",slug:"maize",image:"https://images.unsplash.com/photo-1551754655-cd27e38d2076?w=700&auto=format&fit=crop"},
+{name:"Cotton",slug:"cotton",image:"https://images.unsplash.com/photo-1594911772123-8f7d0f5a4f20?w=700&auto=format&fit=crop"},
+{name:"Vegetables",slug:"vegetables",image:"https://images.unsplash.com/photo-1540420773420-3366772f4999?w=700&auto=format&fit=crop"},
+{name:"Citrus",slug:"citrus",image:"https://images.unsplash.com/photo-1547514701-42782101795e?w=700&auto=format&fit=crop"},
+{name:"Sugarcane",slug:"sugarcane",image:"https://images.unsplash.com/photo-1599909533730-f9d2a1a4e2c4?w=700&auto=format&fit=crop"},
+{name:"Potato",slug:"potato",image:"https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=700&auto=format&fit=crop"}
 ];

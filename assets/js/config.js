@@ -1,15 +1,14 @@
-/* Store settings: update these values before launch. No contact details or policies are fabricated. */
+/* Store details: add your real support number, WhatsApp and social links before launch. */
 window.STORE_CONFIG = {
-  name: "WELLNESS INTER PRICESS",
-  tagline: "Everyday, more mindful",
-  currency: "PKR",
-  locale: "en-PK",
-  announcement: "A more mindful approach to everyday wellness",
-  email: "",
-  whatsapp: "",
-  instagram: "",
-  facebook: "",
-  shippingNote: "Delivery options and charges will be confirmed at checkout.",
-  checkoutUrl: "",
-  currencySymbol: "Rs "
+ name:"WELLNESS INTER PRICESS",
+ tagline:"Agriculture & Farming Store",
+ currency:"PKR",
+ currencySymbol:"Rs ",
+ supportPhone:"",
+ supportWhatsapp:"",
+ email:"",
+ facebook:"",
+ instagram:"",
+ shippingNote:"Delivery options and charges will be confirmed before an order is accepted.",
+ checkoutUrl:""
 };

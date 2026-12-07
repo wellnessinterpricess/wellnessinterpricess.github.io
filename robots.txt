@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wellnessinterpricess.github.io/sitemap.xml
